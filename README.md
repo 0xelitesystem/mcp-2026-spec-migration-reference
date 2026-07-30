@@ -21,6 +21,10 @@ People who already run MCP servers, or maintain tooling around them, and need to
 
 This reference is maintained alongside the rest of an MCP toolchain in this org: [mcp-server-registry](https://github.com/0xelitesystem/mcp-server-registry) (a curated registry of MCP servers), [mcp-config-generator](https://github.com/0xelitesystem/mcp-config-generator) (client config generation), and [claude-mcp-starter](https://github.com/0xelitesystem/claude-mcp-starter) (a minimal server starting point). Keeping those accurate against a moving spec is why this document exists.
 
+## More
+
+Part of a catalog of single-file browser tools and plain-language references, all MIT licensed and dependency-free: [0xelitesystem.github.io](https://0xelitesystem.github.io/). Built by [elitesystem.ai](https://elitesystem.ai).
+
 ## License
 
 MIT. See [LICENSE](LICENSE).
