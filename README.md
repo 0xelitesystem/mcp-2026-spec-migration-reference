@@ -19,7 +19,7 @@ This is the largest revision of the Model Context Protocol since launch: the ses
 
 People who already run MCP servers, or maintain tooling around them, and need to know what the 2026-07-28 release means in practice: what to change, in what order, and what can safely wait. It assumes you know pre-2026 MCP basics (tools, resources, prompts, transports). If you do not, start with [mcp-basics-reference](https://github.com/0xelitesystem/mcp-basics-reference), which covers the pre-2026 fundamentals; this reference covers only what is new.
 
-This reference is maintained alongside the rest of an MCP toolchain in this org: [mcp-server-registry](https://github.com/0xelitesystem/mcp-server-registry) (a curated registry of MCP servers), [mcp-config-generator](https://github.com/0xelitesystem/mcp-config-generator) (client config generation), and [claude-mcp-starter](https://github.com/0xelitesystem/claude-mcp-starter) (a minimal server starting point). Keeping those accurate against a moving spec is why this document exists.
+This reference is maintained alongside the rest of an MCP toolchain in this org: [mcp-server-registry](https://github.com/0xelitesystem/mcp-server-registry) (a curated registry of MCP servers), [mcp-config-generator](https://github.com/0xelitesystem/mcp-config-generator) (client config generation), and [mcp-server-minimal-templates](https://github.com/0xelitesystem/mcp-server-minimal-templates) (a minimal server starting point). Keeping those accurate against a moving spec is why this document exists.
 
 ## More
 
